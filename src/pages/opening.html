@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Ôxe Maker 2026 – Abertura</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&display=swap">
+<link rel="stylesheet" href="../styles/screens/opening.css"></head><body>
+<div id="stage">
+<div class="abs" style="inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(1,177,253,.35),rgba(1,177,253,0) 60%)"></div>
+<div class="beam" style="left:60px"></div><div class="beam" style="right:60px;animation-delay:-2.7s"></div>
+<canvas id="fx" width="1920" height="1080"></canvas>
+<div id="heads"></div>
+<div class="abs floor"></div>
+<div id="gk"></div>
+<div id="chip" class="abs"><img src="../../assets/images/organizer-logos-opening.png" alt="Secretaria de Educação, Governo de Pernambuco e GRE Metropolitana Norte" style="width:360px"></div>
+<div id="title" class="abs"><h1>ÔXE MAKER</h1><div class="sub"><i></i>6ª EDIÇÃO · 2026<i></i></div></div>
+<canvas id="cf" width="1920" height="1080" style="z-index:7"></canvas>
+<div id="hint" class="abs" tabindex="-1">Espaço: salva de fogos · F: tela cheia · M: mudo</div>
+</div>
+<section class="audio-gate" id="audio-gate" role="dialog" aria-modal="true" aria-labelledby="audio-title">
+  <h2 id="audio-title">Ôxe Maker 2026</h2>
+  <button id="go" type="button">Ativar som e começar</button>
+  <button class="audio-gate__silent" id="continue-silent" type="button">Continuar sem som</button>
+  <p id="audio-message">O som só começa após sua interação.</p>
+</section>
+<script src="../scripts/screens/opening.js"></script></body></html>
