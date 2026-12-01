@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#050D34">
+    <title>Ôxe Maker 2026 – Apresentação</title>
+    <link rel="stylesheet" href="./src/styles/main.css">
+    <script src="./src/scripts/main.js" defer></script>
+  </head>
+  <body>
+    <main class="presentation" id="presentation" aria-label="Apresentação Ôxe Maker 2026">
+      <iframe
+        class="screen screen--rest is-active"
+        id="rest-screen"
+        src="./src/pages/rest.html"
+        title="Tela de descanso"
+        aria-hidden="false"
+        tabindex="-1"
+        allow="autoplay; fullscreen"
+      ></iframe>
+      <iframe
+        class="screen screen--opening"
+        id="opening-screen"
+        title="Tela de abertura"
+        data-source="./src/pages/opening.html"
+        aria-hidden="true"
+        tabindex="-1"
+        allow="autoplay; fullscreen"
+      ></iframe>
+
+      <button
+        class="screen-switch screen-switch--cover"
+        id="screen-switch"
+        type="button"
+        aria-label="Abrir a tela de abertura"
+      >
+        <span class="screen-switch__label">Abrir tela de abertura</span>
+      </button>
+      <p class="hint" id="hint">Clique ou seta →: abrir a apresentação · 1: descanso · F: tela cheia</p>
+      <p class="tag is-hidden" id="tag" aria-hidden="true"></p>
+      <p class="screen-reader-only" id="announcement" aria-live="polite"></p>
+    </main>
+  </body>
+</html>
