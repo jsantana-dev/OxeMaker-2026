@@ -92,7 +92,15 @@ function toggleFullscreen() {
       return;
     }
 
-    const result = exitFullscreen.call(document);
+    let result;
+    try {
+      result = exitFullscreen.call(document);
+    } catch (error) {
+      console.error('Não foi possível sair da tela cheia.', error);
+      showHint('Não foi possível sair da tela cheia.');
+      return;
+    }
+
     if (result && typeof result.catch === 'function') {
       result.catch((error) => {
         console.error('Não foi possível sair da tela cheia.', error);
@@ -107,7 +115,15 @@ function toggleFullscreen() {
     return;
   }
 
-  const result = requestFullscreen.call(presentation);
+  let result;
+  try {
+    result = requestFullscreen.call(presentation);
+  } catch (error) {
+    console.error('Não foi possível ativar a tela cheia.', error);
+    showHint('Não foi possível ativar a tela cheia.');
+    return;
+  }
+
   if (result && typeof result.catch === 'function') {
     result.catch((error) => {
       console.error('Não foi possível ativar a tela cheia.', error);
