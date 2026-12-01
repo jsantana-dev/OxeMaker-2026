@@ -93,10 +93,10 @@ body {
   top: 180px;
   left: 80px;
   color: var(--yellow);
-  font-size: 270px;
+  font-size: 205px;
   font-weight: 900;
   line-height: 0.98;
-  letter-spacing: 2px;
+  letter-spacing: 1px;
 }
 
 #ttl div {
@@ -121,9 +121,9 @@ body {
 }
 
 .L.Y {
-  margin-left: 40px;
+  margin-left: 24px;
   color: var(--cyan);
-  font-size: 150px;
+  font-size: 112px;
   text-shadow:
     1.3px 1.3px 0 #0191d6,
     2.6px 2.6px 0 #0182c0,
